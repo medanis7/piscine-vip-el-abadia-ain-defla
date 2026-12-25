@@ -1,0 +1,593 @@
+{
+  "site": {
+    "projectName": "piscine-vip-el-abadia-ain-defla",
+    "previewUrl": "https://piscine-vip-el-abadia-ain-defla.pages.dev/",
+    "defaultLang": "fr",
+    "logo": "images/client/profile.jpg",
+    "ogImage": "images/stock/hero-rooftop-pool.jpg"
+  },
+  "contact": {
+    "phoneDisplay": "+213 799 34 36 96",
+    "phoneRaw": "+213799343696",
+    "whatsapp": "213799343696",
+    "email": "kramdh44@gmail.com",
+    "addressFr": "El Abadia, Aïn Defla, Algérie",
+    "addressAr": "العبادية، ولاية عين الدفلى، الجزائر",
+    "facebook": "https://www.facebook.com/Piscine-VIP-61572024581454",
+    "facebookLabel": "Piscine VIP | El Abadia",
+    "hoursFr": "Ouvert 7j/7",
+    "hoursAr": "مفتوح طوال أيام الأسبوع"
+  },
+  "fr": {
+    "dir": "ltr",
+    "langLabel": "FR",
+    "meta": {
+      "title": "Piscine ViP | Construction & rénovation de piscines à El Abadia, Aïn Defla",
+      "description": "Piscine ViP à El Abadia, Aïn Defla : construction et rénovation de piscines (y compris sur toit et terrasse), décoration et aménagement extérieur, création et entretien de jardins. Devis gratuit."
+    },
+    "brand": {
+      "name": "Piscine ViP",
+      "sub": "El Abadia · Aïn Defla",
+      "slogan": "La qualité dans chaque détail"
+    },
+    "nav": {
+      "home": "Accueil",
+      "services": "Services",
+      "process": "Méthode",
+      "gallery": "Réalisations",
+      "why": "Pourquoi nous",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "cta": "Devis gratuit"
+    },
+    "hero": {
+      "eyebrow": "El Abadia · Aïn Defla · Algérie",
+      "title": "Votre piscine sur mesure, du premier trait à la dernière finition.",
+      "subtitle": "Piscine ViP construit et rénove des piscines, aménage vos extérieurs et entretient vos jardins. Un seul partenaire pour transformer votre espace en un lieu où il fait bon vivre.",
+      "primary": "Demander un devis gratuit",
+      "secondary": "Découvrir nos services",
+      "image": "images/stock/hero-rooftop-pool.jpg",
+      "imageAlt": "Piscine sur toit avec terrasse en bois",
+      "badgeTitle": "La qualité dans chaque détail",
+      "badgeText": "Construction · Rénovation · Aménagement",
+      "floatTitle": "Visite & devis gratuits",
+      "floatText": "Piscines sur toit, terrasses, extérieurs et jardins"
+    },
+    "trust": [
+      {
+        "title": "Devis gratuit",
+        "text": "Visite du site et étude de votre projet sans engagement"
+      },
+      {
+        "title": "Piscines sur toit",
+        "text": "Bassins sur mesure adaptés aux terrasses et aux toits"
+      },
+      {
+        "title": "Extérieurs soignés",
+        "text": "Pergolas, gazon synthétique, dallages et finitions"
+      },
+      {
+        "title": "Jardins entretenus",
+        "text": "Création et suivi régulier de vos espaces verts"
+      }
+    ],
+    "services": {
+      "eyebrow": "Nos services",
+      "title": "Trois savoir-faire, une même exigence",
+      "subtitle": "De la première pelletée au dernier coup de balai, nous prenons en charge votre projet de A à Z.",
+      "cta": "Parler de mon projet",
+      "items": [
+        {
+          "number": "01",
+          "title": "Construction & rénovation de piscines",
+          "description": "Des bassins pensés pour votre espace, réalisés avec des matériaux durables et des finitions soignées.",
+          "bullets": [
+            "Piscines sur mesure, y compris sur toit et terrasse",
+            "Revêtements, mosaïque et margelles",
+            "Rénovation complète : étanchéité, structure et finitions",
+            "Nettoyage, lavage haute pression, pompage et remise en service"
+          ],
+          "image": "images/stock/service-construction.jpg",
+          "alt": "Piscine privée vue d'en haut"
+        },
+        {
+          "number": "02",
+          "title": "Décoration & aménagement extérieur",
+          "description": "Prolongez votre piscine avec des espaces extérieurs agréables, pratiques et faciles à vivre.",
+          "bullets": [
+            "Pergolas en bois et structures sur mesure",
+            "Gazon synthétique et revêtements de sol",
+            "Aménagement des abords de piscine et des terrasses",
+            "Décoration et valorisation des espaces perdus"
+          ],
+          "image": "images/stock/service-decoration.jpg",
+          "alt": "Piscine avec pergola en bois et gazon"
+        },
+        {
+          "number": "03",
+          "title": "Création & entretien de jardins",
+          "description": "Un jardin vert et accueillant toute l'année, pensé pour sublimer votre espace piscine.",
+          "bullets": [
+            "Conception et création d'espaces verts",
+            "Plantation, gazon et bordures",
+            "Entretien régulier : tonte, taille et nettoyage",
+            "Contrats d'entretien saisonniers"
+          ],
+          "image": "images/stock/service-gardens.jpg",
+          "alt": "Piscine entourée d'un jardin verdoyant"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Notre méthode",
+      "title": "Un chantier clair, du début à la fin",
+      "subtitle": "Vous savez ce qui sera fait, comment et dans quel ordre. Pas de zone d'ombre, pas de mauvaise surprise.",
+      "steps": [
+        {
+          "number": "1",
+          "title": "Visite & écoute",
+          "text": "Nous venons sur place, écoutons vos idées et vérifions les contraintes techniques de votre espace."
+        },
+        {
+          "number": "2",
+          "title": "Devis clair et détaillé",
+          "text": "Vous recevez une proposition précise, avec les matériaux, les finitions et les étapes du chantier."
+        },
+        {
+          "number": "3",
+          "title": "Travaux & suivi",
+          "text": "Nos équipes réalisent les travaux avec soin et vous tiennent informé à chaque étape."
+        },
+        {
+          "number": "4",
+          "title": "Réception & conseils",
+          "text": "Nous vérifions ensemble le résultat et vous donnons les bons conseils pour profiter longtemps de votre espace."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Nos réalisations",
+      "title": "Des espaces qui donnent envie d'y être",
+      "subtitle": "Piscines, terrasses et jardins : découvrez l'esprit de nos projets.",
+      "note": "Photos d'illustration non contractuelles. Elles seront remplacées par les photos réelles des projets Piscine ViP.",
+      "items": [
+        {
+          "image": "images/stock/hero-rooftop-pool.jpg",
+          "title": "Piscine sur toit avec vue dégagée",
+          "tag": "Piscine sur toit"
+        },
+        {
+          "image": "images/stock/gallery-terrace.jpg",
+          "title": "Terrasse et piscine sur toit",
+          "tag": "Terrasse"
+        },
+        {
+          "image": "images/stock/service-decoration.jpg",
+          "title": "Pergola en bois et mosaïque bleue",
+          "tag": "Aménagement extérieur"
+        },
+        {
+          "image": "images/stock/service-gardens.jpg",
+          "title": "Jardin arboré autour de la piscine",
+          "tag": "Jardin"
+        },
+        {
+          "image": "images/stock/gallery-garden-chateau.jpg",
+          "title": "Grande pelouse et bassin classique",
+          "tag": "Espace vert"
+        },
+        {
+          "image": "images/stock/gallery-pool-dusk.jpg",
+          "title": "Piscine éclairée au crépuscule",
+          "tag": "Finition"
+        },
+        {
+          "image": "images/stock/gallery-renovation.jpg",
+          "title": "Ligne d'eau et finitions",
+          "tag": "Rénovation"
+        },
+        {
+          "image": "images/stock/gallery-lounge.jpg",
+          "title": "Espace détente au bord de l'eau",
+          "tag": "Décoration"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "Pourquoi Piscine ViP",
+      "title": "Un seul partenaire, trois savoir-faire",
+      "text": "Piscine ViP réunit sur un même chantier la maîtrise de l'eau, l'aménagement des extérieurs et l'entretien des jardins. Vous n'avez qu'un seul interlocuteur pour tout votre projet.",
+      "image": "images/stock/gallery-aerial.jpg",
+      "imageAlt": "Piscine privée vue du ciel avec terrasse",
+      "quote": "La qualité dans chaque détail.",
+      "quoteSub": "Le slogan qui guide chaque chantier Piscine ViP, de la structure au dernier joint.",
+      "points": [
+        {
+          "title": "Un seul interlocuteur",
+          "text": "Piscine, terrasse, pergola et jardin sont coordonnés par la même équipe."
+        },
+        {
+          "title": "Chantiers propres",
+          "text": "Nous respectons votre maison, votre voisinage et votre quotidien pendant les travaux."
+        },
+        {
+          "title": "Matériaux durables",
+          "text": "Des équipements et des finitions choisis pour résister au climat et au temps."
+        },
+        {
+          "title": "Conseils honnêtes",
+          "text": "Nous vous disons ce qui est utile, ce qui peut attendre et ce qui mérite un investissement."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "title": "Tout ce qu'il faut savoir avant de commencer",
+      "items": [
+        {
+          "q": "Intervenez-vous en dehors d'El Abadia ?",
+          "a": "Nous intervenons à El Abadia, dans la wilaya d'Aïn Defla et ses environs, et nous avons réalisé des projets à Kouba (Alger) et dans d'autres localités. Contactez-nous pour vérifier votre zone."
+        },
+        {
+          "q": "Construisez-vous des piscines sur toit ou terrasse ?",
+          "a": "Oui. Nous réalisons des piscines adaptées aux toits et aux terrasses, avec une attention particulière portée à la structure, à l'étanchéité et aux finitions."
+        },
+        {
+          "q": "Proposez-vous la rénovation de piscines existantes ?",
+          "a": "Oui : remise en état, étanchéité, revêtements et margelles, nettoyage, lavage haute pression, pompage de l'eau et remplacement des équipements si nécessaire."
+        },
+        {
+          "q": "Combien de temps prend un projet ?",
+          "a": "La durée dépend de la taille du bassin, du type de travaux et des finitions choisies. Après la visite, vous recevez un planning clair avec votre devis."
+        },
+        {
+          "q": "Comment obtenir un devis ?",
+          "a": "Remplissez le formulaire de contact ou écrivez-nous sur WhatsApp. Nous convenons d'une visite pour comprendre votre projet, puis vous recevez un devis détaillé."
+        },
+        {
+          "q": "Travaillez-vous avec les particuliers et les professionnels ?",
+          "a": "Oui, nous accompagnons les particuliers, les villas, les résidences et les projets professionnels partout dans la région."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Parlons de votre projet",
+      "subtitle": "Envoyez-nous quelques détails et nous vous répondons rapidement. La visite et le devis sont gratuits et sans engagement.",
+      "phoneLabel": "Téléphone",
+      "whatsappLabel": "WhatsApp",
+      "whatsappAction": "Écrire sur WhatsApp",
+      "emailLabel": "E-mail",
+      "addressLabel": "Localisation",
+      "hoursLabel": "Disponibilité",
+      "facebookLabel": "Facebook",
+      "mapNote": "El Abadia, wilaya d'Aïn Defla, Algérie",
+      "formTitle": "Demander un devis gratuit",
+      "formSub": "Remplissez ce formulaire, votre message s'ouvrira dans WhatsApp.",
+      "form": {
+        "name": "Nom complet",
+        "namePlaceholder": "Votre nom",
+        "phone": "Téléphone",
+        "phonePlaceholder": "Ex. 0555 00 00 00",
+        "service": "Service souhaité",
+        "serviceOptions": [
+          "Construction de piscine",
+          "Rénovation de piscine",
+          "Décoration & aménagement extérieur",
+          "Création ou entretien de jardin",
+          "Autre projet"
+        ],
+        "city": "Commune / Wilaya",
+        "cityPlaceholder": "Ex. El Abadia, Aïn Defla",
+        "message": "Votre projet",
+        "messagePlaceholder": "Décrivez votre espace, vos envies et votre budget indicatif si vous le souhaitez.",
+        "submit": "Envoyer sur WhatsApp",
+        "emailFallback": "Envoyer par e-mail",
+        "requiredNote": "Champs obligatoires : nom, téléphone et service.",
+        "sentNote": "Votre message est prêt dans WhatsApp. Si rien ne s'ouvre, utilisez le bouton d'appel ou l'e-mail ci-contre.",
+        "waIntro": "Bonjour Piscine ViP, je souhaite un devis gratuit.",
+        "waName": "Nom",
+        "waPhone": "Téléphone",
+        "waService": "Service",
+        "waCity": "Commune / Wilaya",
+        "waMessage": "Projet"
+      }
+    },
+    "footer": {
+      "about": "Construction et rénovation de piscines, décoration et aménagement extérieur, création et entretien de jardins à El Abadia, Aïn Defla.",
+      "servicesTitle": "Services",
+      "linksTitle": "Liens rapides",
+      "contactTitle": "Contact",
+      "rights": "Tous droits réservés.",
+      "mediaNote": "Photos d'illustration : elles seront remplacées par les réalisations réelles de Piscine ViP.",
+      "builtBy": "Présentation réalisée par Anixis"
+    },
+    "whatsappFloat": "WhatsApp"
+  },
+  "ar": {
+    "dir": "rtl",
+    "langLabel": "AR",
+    "meta": {
+      "title": "Piscine ViP | بناء وتجديد المسابح بالعبادية، عين الدفلى",
+      "description": "Piscine ViP بالعبادية، ولاية عين الدفلى: بناء وتجديد المسابح بما فيها مسابح الأسطح والتيراسات، الديكور والتهيئة الخارجية، إنشاء وصيانة الحدائق. عرض سعر مجاني."
+    },
+    "brand": {
+      "name": "Piscine ViP",
+      "sub": "العبادية · عين الدفلى",
+      "slogan": "الجودة في كل التفاصيل"
+    },
+    "nav": {
+      "home": "الرئيسية",
+      "services": "خدماتنا",
+      "process": "طريقة العمل",
+      "gallery": "أعمالنا",
+      "why": "لماذا نحن",
+      "faq": "أسئلة شائعة",
+      "contact": "اتصل بنا",
+      "cta": "عرض سعر مجاني"
+    },
+    "hero": {
+      "eyebrow": "العبادية · ولاية عين الدفلى · الجزائر",
+      "title": "مسبحك على المقاس، من أول تصميم إلى آخر لمسة.",
+      "subtitle": "Piscine ViP تبني وتجدد المسابح، تهيئ المساحات الخارجية وتعتني بحدائقكم. شريك واحد لتحويل مساحتكم إلى مكان يستحق أن تعيشوا فيه أجمل اللحظات.",
+      "primary": "اطلب عرض سعر مجاني",
+      "secondary": "اكتشف خدماتنا",
+      "image": "images/stock/hero-rooftop-pool.jpg",
+      "imageAlt": "مسبح على السطح مع شرفة خشبية",
+      "badgeTitle": "الجودة في كل التفاصيل",
+      "badgeText": "بناء · تجديد · تهيئة",
+      "floatTitle": "زيارة وعرض سعر مجاني",
+      "floatText": "مسابح الأسطح، التيراسات، المحيط والحدائق"
+    },
+    "trust": [
+      {
+        "title": "عرض سعر مجاني",
+        "text": "زيارة للموقع ودراسة مشروعكم بدون التزام"
+      },
+      {
+        "title": "مسابح على الأسطح",
+        "text": "أحواض على المقاس تتلاءم مع التيراسات والأسطح"
+      },
+      {
+        "title": "محيط متقن",
+        "text": "برغولات، عشب اصطناعي، تبليط ولمسات نهائية"
+      },
+      {
+        "title": "حدائق بصيانة مستمرة",
+        "text": "تصميم ومتابعة دورية لمساحاتكم الخضراء"
+      }
+    ],
+    "services": {
+      "eyebrow": "خدماتنا",
+      "title": "ثلاثة تخصصات، معيار واحد للجودة",
+      "subtitle": "من أول حفرة إلى آخر لمسة تنظيف، نتكفل بمشروعكم من الألف إلى الياء.",
+      "cta": "تحدث عن مشروعي",
+      "items": [
+        {
+          "number": "01",
+          "title": "بناء وتجديد المسابح",
+          "description": "أحواض مصممة حسب مساحتكم، بمواد متينة ولمسات نهائية متقنة.",
+          "bullets": [
+            "بناء مسابح حسب الطلب، بما فيها مسابح الأسطح والتيراسات",
+            "التبليط، الموزاييك والحواف",
+            "تجديد شامل: العزل، الهيكل والتشطيبات",
+            "التنظيف، الغسل بالضغط، ضخ المياه وإعادة التشغيل"
+          ],
+          "image": "images/stock/service-construction.jpg",
+          "alt": "مسبح خاص من الأعلى"
+        },
+        {
+          "number": "02",
+          "title": "الديكور والتهيئة الخارجية",
+          "description": "مدوا جمال مسابحكم إلى محيطها بمساحات خارجية أنيقة وعملية وسهلة العيش.",
+          "bullets": [
+            "برغولات خشبية وهياكل حسب الطلب",
+            "العشب الاصطناعي وأغطية الأرضيات",
+            "تهيئة محيط المسابح والشرفات",
+            "ديكور واستغلال المساحات الفارغة"
+          ],
+          "image": "images/stock/service-decoration.jpg",
+          "alt": "مسبح مع برغولة خشبية وعشب"
+        },
+        {
+          "number": "03",
+          "title": "إنشاء وصيانة الحدائق",
+          "description": "حديقة خضراء وجاذبة طوال السنة، مكملة لجمال مساحة المسبح.",
+          "bullets": [
+            "تصميم وإنشاء المساحات الخضراء",
+            "الغرس، العشب والحدود",
+            "صيانة دورية: القص، التقليم والتنظيف",
+            "عقود صيانة موسمية"
+          ],
+          "image": "images/stock/service-gardens.jpg",
+          "alt": "مسبح تحيط به حديقة خضراء"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "طريقة العمل",
+      "title": "ورشة واضحة من البداية إلى النهاية",
+      "subtitle": "تعرفون ما سيتم إنجازه، وكيف، وبأي ترتيب. بدون غموض وبدون مفاجآت.",
+      "steps": [
+        {
+          "number": "1",
+          "title": "زيارة واستماع",
+          "text": "نزور المكان، نستمع إلى أفكاركم ونتحقق من الخصائص التقنية لمساحتكم."
+        },
+        {
+          "number": "2",
+          "title": "عرض سعر واضح ومفصل",
+          "text": "تتوصلون بعرض دقيق يوضح المواد، التشطيبات ومراحل الإنجاز."
+        },
+        {
+          "number": "3",
+          "title": "الإنجاز والمتابعة",
+          "text": "فرقنا تنجز الأشغال بعناية وتبقيكم على اطلاع في كل مرحلة."
+        },
+        {
+          "number": "4",
+          "title": "التسليم والنصائح",
+          "text": "نتحقق معاً من النتيجة ونقدم لكم النصائح المناسبة للاستمتاع بمساحتكم طويلاً."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "آخر أعمالنا",
+      "title": "مساحات تجعلك تتمنى البقاء فيها",
+      "subtitle": "مسابح، شرفات وحدائق: اكتشفوا روح مشاريعنا.",
+      "note": "صور توضيحية غير تعاقدية. سيتم استبدالها بالصور الحقيقية لمشاريع Piscine ViP.",
+      "items": [
+        {
+          "image": "images/stock/hero-rooftop-pool.jpg",
+          "title": "مسبح على السطح بإطلالة مفتوحة",
+          "tag": "مسبح على السطح"
+        },
+        {
+          "image": "images/stock/gallery-terrace.jpg",
+          "title": "شرفة ومسبح على السطح",
+          "tag": "شرفة"
+        },
+        {
+          "image": "images/stock/service-decoration.jpg",
+          "title": "برغولة خشبية وموزاييك أزرق",
+          "tag": "تهيئة خارجية"
+        },
+        {
+          "image": "images/stock/service-gardens.jpg",
+          "title": "حديقة أشجار حول المسبح",
+          "tag": "حديقة"
+        },
+        {
+          "image": "images/stock/gallery-garden-chateau.jpg",
+          "title": "مسطح أخضر واسع وحوض كلاسيكي",
+          "tag": "مساحة خضراء"
+        },
+        {
+          "image": "images/stock/gallery-pool-dusk.jpg",
+          "title": "مسبح مضاء عند الغروب",
+          "tag": "تشطيب"
+        },
+        {
+          "image": "images/stock/gallery-renovation.jpg",
+          "title": "خط الماء والتشطيبات",
+          "tag": "تجديد"
+        },
+        {
+          "image": "images/stock/gallery-lounge.jpg",
+          "title": "فضاء استراحة على حافة الماء",
+          "tag": "ديكور"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "لماذا Piscine ViP",
+      "title": "شريك واحد، ثلاثة تخصصات",
+      "text": "تجمع Piscine ViP في نفس الورشة بين إتقان الماء، تهيئة المحيط والعناية بالحدائق. تتعاملون مع مسؤول واحد طوال المشروع.",
+      "image": "images/stock/gallery-aerial.jpg",
+      "imageAlt": "مسبح خاص من الأعلى مع شرفة",
+      "quote": "الجودة في كل التفاصيل.",
+      "quoteSub": "الشعار الذي يوجه كل ورشة Piscine ViP، من الهيكل إلى آخر وصلة.",
+      "points": [
+        {
+          "title": "مسؤول واحد",
+          "text": "المسبح، الشرفة، البرغولة والحديقة ينسق بينها نفس الفريق."
+        },
+        {
+          "title": "ورشات نظيفة",
+          "text": "نحترم منزلكم، جيرانكم وحياتكم اليومية خلال الأشغال."
+        },
+        {
+          "title": "مواد تدوم",
+          "text": "تجهيزات وتشطيبات مختارة لمقاومة المناخ ومرور الزمن."
+        },
+        {
+          "title": "نصائح صادقة",
+          "text": "نخبركم بما هو ضروري، وما يمكن تأجيله، وما يستحق الاستثمار فيه."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "أسئلة شائعة",
+      "title": "كل ما تحتاج معرفته قبل البدء",
+      "items": [
+        {
+          "q": "هل تتدخلون خارج العبادية؟",
+          "a": "نتدخل في العبادية، ولاية عين الدفلى وضواحيها، وقد أنجزنا مشاريع في القبة (الجزائر العاصمة) ومناطق أخرى. اتصلوا بنا للتأكد من منطقتكم."
+        },
+        {
+          "q": "هل تبنون مسابح على الأسطح أو التيراسات؟",
+          "a": "نعم. ننجز مسابح تتلاءم مع الأسطح والتيراسات، مع عناية خاصة بالهيكل والعزل والتشطيبات."
+        },
+        {
+          "q": "هل تقومون بتجديد المسابح القديمة؟",
+          "a": "نعم: إعادة التأهيل، العزل، التبليط والحواف، التنظيف، الغسل بالضغط، ضخ المياه واستبدال التجهيزات عند الحاجة."
+        },
+        {
+          "q": "كم يستغرق المشروع من الوقت؟",
+          "a": "المدة تعتمد على حجم الحوض، نوع الأشغال والتشطيبات المختارة. بعد الزيارة تتوصلون بجدول زمني واضح مع عرض السعر."
+        },
+        {
+          "q": "كيف أحصل على عرض سعر؟",
+          "a": "املأ نموذج الاتصال أو راسلنا على واتساب. نتفق على موعد زيارة لفهم مشروعكم، ثم تتوصلون بعرض سعر مفصل."
+        },
+        {
+          "q": "هل تعملون مع الأفراد والمهنيين؟",
+          "a": "نعم، نرافق الأفراد، الفيلات، الإقامات والمشاريع المهنية في كل المنطقة."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "اتصل بنا",
+      "title": "لنتحدث عن مشروعكم",
+      "subtitle": "أرسلوا لنا بعض التفاصيل وسنجيبكم بسرعة. الزيارة وعرض السعر مجانيان وبدون التزام.",
+      "phoneLabel": "الهاتف",
+      "whatsappLabel": "واتساب",
+      "whatsappAction": "راسلنا على واتساب",
+      "emailLabel": "البريد الإلكتروني",
+      "addressLabel": "الموقع",
+      "hoursLabel": "أوقات العمل",
+      "facebookLabel": "فيسبوك",
+      "mapNote": "العبادية، ولاية عين الدفلى، الجزائر",
+      "formTitle": "اطلب عرض سعر مجاني",
+      "formSub": "املأ هذا النموذج وسيفتح رسالتك مباشرة في واتساب.",
+      "form": {
+        "name": "الاسم الكامل",
+        "namePlaceholder": "اسمك",
+        "phone": "رقم الهاتف",
+        "phonePlaceholder": "مثال: 0555 00 00 00",
+        "service": "الخدمة المطلوبة",
+        "serviceOptions": [
+          "بناء مسبح",
+          "تجديد مسبح",
+          "ديكور وتهيئة خارجية",
+          "إنشاء أو صيانة حديقة",
+          "مشروع آخر"
+        ],
+        "city": "البلدية / الولاية",
+        "cityPlaceholder": "مثال: العبادية، عين الدفلى",
+        "message": "مشروعكم",
+        "messagePlaceholder": "صفوا مساحتكم، رغباتكم والميزانية التقريبية إن أردتم.",
+        "submit": "إرسال عبر واتساب",
+        "emailFallback": "إرسال عبر البريد",
+        "requiredNote": "الحقول الإلزامية: الاسم، الهاتف والخدمة.",
+        "sentNote": "رسالتكم جاهزة في واتساب. إذا لم يفتح شيء، استعملوا زر الاتصال أو البريد الإلكتروني.",
+        "waIntro": "مرحباً Piscine ViP، أريد عرض سعر مجاني.",
+        "waName": "الاسم",
+        "waPhone": "الهاتف",
+        "waService": "الخدمة",
+        "waCity": "البلدية / الولاية",
+        "waMessage": "المشروع"
+      }
+    },
+    "footer": {
+      "about": "بناء وتجديد المسابح، الديكور والتهيئة الخارجية، إنشاء وصيانة الحدائق بالعبادية، ولاية عين الدفلى.",
+      "servicesTitle": "الخدمات",
+      "linksTitle": "روابط سريعة",
+      "contactTitle": "الاتصال",
+      "rights": "جميع الحقوق محفوظة.",
+      "mediaNote": "صور توضيحية: سيتم استبدالها بصور المشاريع الحقيقية لـ Piscine ViP.",
+      "builtBy": "موقع تقديمي من إنجاز Anixis"
+    },
+    "whatsappFloat": "واتساب"
+  }
+}
